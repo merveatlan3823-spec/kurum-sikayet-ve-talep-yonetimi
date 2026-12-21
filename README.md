@@ -10,7 +10,8 @@ Kurum ve topluluklar için vatandaşların talep/şikâyet oluşturabildiği, ba
 - Başvuru oluşturma, listeleme, metin/kategori/durum filtreleme, güncelleme ve silme.
 - Yönetici tüm başvuruları görüntüler ve durumlarını değiştirir. Vatandaş yalnızca kendi başvurularını görebilir/yönetebilir.
 - İşlem geçmişi, form doğrulaması, PDO prepared statements, çıktı kaçışlama (`htmlspecialchars`) ve CSRF token koruması.
-- Mobil uyumlu arayüz.
+- Mobil uyumlu arayüz; başvuru oluşturma ekranında konu ve öncelik kartları, süreç adımları, açıklama ipuçları ve karakter sayacı.
+- Uygulamayla birlikte sunulan yerel SVG çizimi; sayfa görselleri için harici görsel servisi gerektirmez.
 
 ## Gereksinimler
 
@@ -55,6 +56,7 @@ Arayüz yerel PHP sunucusunda açıldığında aşağıdaki ekranların görünt
 | Giriş ve hesap oluşturma | `docs/screenshots/giris.png` |
 | Başvuru listesi ve filtreler | `docs/screenshots/basvurular.png` |
 | Başvuru detay ve işlem geçmişi | `docs/screenshots/basvuru-detay.png` |
+| Yeni başvuru formu ve konu kartları | `docs/screenshots/yeni-basvuru.png` |
 
 Görüntüleri ekledikten sonra bu tabloya görsel bağlantıları ekleyin; örnek: `![Başvuru listesi](docs/screenshots/basvurular.png)`.
 
